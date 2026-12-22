@@ -24,7 +24,7 @@ dependencies = [
     "pre-commit==4.6.2",
     "pytest==9.1.1",
     "openevals==0.2.0",
-    "scrapy==2.18.0",
+    "scrapy==2.20.0",
     "beautifulsoup4==4.15.0",
     "lxml==6.1.2",
     "pytest-playwright==0.9.0",
